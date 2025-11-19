@@ -1,0 +1,39 @@
+body{
+
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.test{
+
+    width: 80%;
+
+}
+
+#data-insights{
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+#top-bottom-countries{
+    width: 100%;
+}
+
+.top-bottom-block{
+
+    justify-content: space-between;
+    align-items: center; 
+    width: 100%;
+
+}
+
+.reverse{
+    display: flex;
+    flex-direction: column-reverse;
+}
